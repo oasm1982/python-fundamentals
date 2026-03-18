@@ -1,0 +1,1 @@
+print("Hola desde mi primer script en VS Code 🎉")
